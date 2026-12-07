@@ -6,15 +6,15 @@ cask "gh-pr-lander" do
     end
   end
 
-  version "0.12.0"
+  version "0.13.0"
 
   on_macos do
     on_arm do
-      sha256 "b6ed4d7743a29c2172e622f550cc4b36e742ec6c79d2d084ed32c6991e9324af"
+      sha256 "fe3053a55bcabd61abeee3f621d1cb14d5b19332f209c2d732aacf8ce8a31595"
       url "https://github.com/utkuozdemir/gh-pr-lander/releases/download/v#{version}/gh-pr-lander_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "b43120b4cb6511807f7d9877d4eb49cb42db71eeff43f25ac489aeab764eb866"
+      sha256 "5d4c8b3c81f6ed5afa419e683e08359b1a6bd8ed08d7276ec3a4697c591b2648"
       url "https://github.com/utkuozdemir/gh-pr-lander/releases/download/v#{version}/gh-pr-lander_#{version}_darwin_amd64.tar.gz"
     end
   end
